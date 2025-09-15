@@ -1,14 +1,13 @@
-# SoK: Software Vulnerability Datasets
+# 基于属性的软件漏洞数据集评估与构建建议
 
-## Description
-Software vulnerabilities are a primary cause of cyberattacks, with new vulnerabilities being discovered on a daily basis.There is a community studying a range of problems related to vulnerability analysis, detection, and automated patching, all of which require competent datasets. However, there is no systematic understanding on the competency of vulnerability datasets for these purposes or application tasks, let alone benchmark datasets. The present SoK aims to fill this void by proposing a set of attributes to characterize software vulnerability datasets. We evaluate the impact of the dataset attributes on the effectiveness of four application tasks. We show that the attributes and their characteristics can not only guide researchers in selecting suitable datasets for their application tasks, but also guide the creation of future datasets that exhibit the desired characteristics.
+## 描述
+软件漏洞是网络攻击的主要入口,且每天都会有大量新漏洞被发现.为应对这一问题,研究人员提出了漏洞分析、漏洞检测以及自动化补丁生成等方法,而这些研究均高度依赖漏洞数据集.然而,目前缺乏对漏洞数据集能力的系统性认识,更没有统一的评测基准.针对这一问题提出了一套用于刻画漏洞数据集能力的属性体系,并从多个维度分析其有效性.在四类应用任务中,评估了八种模型在不同属性条件下的表现,结果表明所提出的属性能够显著影响模型的有效性.基于此进一步指出,这些属性及其特征不仅能够帮助研究者为特定模型选择合适的数据集,还能为未来构建具备目标特征的漏洞数据集提供参考与指导.
 
-We first conduct a study of 72 vulnerability datasets, including 64 academic publications and 8 industrial datasets, then we identify and systematize 32 vulnerability datasets that are publicly available.
-We also discuss future research directions.
+我们首先对72个漏洞数据集（含64篇学术论文与8个工业数据集）进行研究，进而筛选出32个公开可用的漏洞数据集并进行系统化整理，最后总结了漏洞数据集的构建建议。
 
-## Vulnerability Datasets
-32 open-source vulnerability datasets along with their corresponding papers and open-source links:
-| Dataset | Paper | Venue/Organization | Year | Link (for Datasets) |
+## 软件漏洞数据集
+32 个开源漏洞数据集及其相应的论文和开源链接：
+| 数据集 | 论文 | 会议/组织 | 年份 | 数据集链接 |
 | --- | --- | --- | --- | --- |
 | [Benchmark](https://link.springer.com/chapter/10.1007/978-3-030-41579-2_13) | Deep learning-based vulnerable function detection: A benchmark | ICICS | 2019 | [link](https://github.com/Seahymn2019/Function-level-Vulnerability-Dataset/tree/master/Data) |
 | [BigVul](https://dl.acm.org/doi/abs/10.1145/3379597.3387501) | A C/C++ Code Vulnerability Dataset with Code Changes and CVE Summaries | MSR | 2020 | [link](https://github.com/ZeoVan/MSR_20_Code_Vulnerability_CSV_Dataset) |
@@ -43,11 +42,11 @@ We also discuss future research directions.
 | [VulnPatchPairs](https://www.usenix.org/conference/usenixsecurity24/presentation/risse) | Uncovering the Limits of Machine Learning for Automatic Vulnerability Detection | USENIX Security | 2024 | [link](https://drive.google.com/file/d/11hRh8YlQFgxxpg1JcLRdnblEFLvXxhpK/edit) |
 | [VulPecker](https://dl.acm.org/doi/abs/10.1145/2991079.2991102) | VulPecker: An Automated Vulnerability Detection System Based on Code Similarity Analysis | ACSAC | 2016 | [link](https://github.com/vulpecker/Vulpecker) |
 
-## Folder Description
-`./attribute/`: The program used to calculate each attribute are stored.  
-- `./attribute/reproduction_package/dq_analysis/attributes/`: Immediacy, Completeness and Uniqueness of implementations are stored in this path.
+## 文件夹描述
+`./attribute/`: 包含用于计算每个属性的程序。 
+- `./attribute/reproduction_package/dq_analysis/attributes/`: 时效性、完整性和唯一性的实现在该路径中。
 
-`./model/`: The model reproduced in the paper are stored.  
+`./model/`: 包含论文中复现的模型。 
 - AMPLE: [Vulnerability Detection with Graph Simplification and Enhanced Graph Representation Learning](https://ieeexplore.ieee.org/document/10172762)
 - CasualVul: [Towards Causal Deep Learning for Vulnerability Detection](https://dl.acm.org/doi/10.1145/3597503.3639170)
 - Le et al.: [On the Use of Fine-grained Vulnerable Code Statements for Software Vulnerability Assessment Models](https://dl.acm.org/doi/10.1145/3524842.3528433)
